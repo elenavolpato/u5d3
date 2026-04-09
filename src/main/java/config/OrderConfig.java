@@ -26,5 +26,4 @@ public class OrderConfig {
             return new Table(4, 4, TableStatus.FREE);
     }
 
-
 }

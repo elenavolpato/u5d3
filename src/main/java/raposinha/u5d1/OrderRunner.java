@@ -14,7 +14,7 @@ import java.util.List;
 public class OrderRunner implements CommandLineRunner {
 
     private final ApplicationContext ctx;
-    @Value("${cover.cost}")
+    @Value("${cover.charge}")
     private double coverCharge;
 
     public OrderRunner(ApplicationContext ctx){
